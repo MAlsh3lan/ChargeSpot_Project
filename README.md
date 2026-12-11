@@ -53,3 +53,41 @@ lib/
       ├── login_screen.dart             # Authentication, registration & quick demo access
       ├── driver_home_screen.dart       # Driver search, booking, charging checkout & garage UI
       └── admin_dashboard_screen.dart   # Admin KPI reports, utilization chart & station controls
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+- Flutter SDK installed (`>= 3.0.0`)
+- Chrome or any supported desktop/mobile target
+
+### Installation & Run
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/MAlsh3lan/ChargeSpot_Project.git](https://github.com/MAlsh3lan/ChargeSpot_Project.git)
+   cd ChargeSpot_Project
+   ```
+2. Install dependencies:
+   ```bash
+   flutter pub get
+   ```
+3. Run the application:
+   ```bash
+   flutter run -d chrome
+   ```
+
+### Demo Credentials
+- **Driver Account:** `driver@chargespot.com` | Password: `123` (or click **Driver App** on the login screen)
+- **Admin Account:** `admin@chargespot.com` | Password: `123` (or click **Admin Panel** on the login screen)
+
+---
+
+## Team Members (Group 4)
+| Name | Student ID | Role |
+| :--- | :--- | :--- |
+| **Muhnnad Alshaalan** | 445019381 | Team Leader / Full-Stack Flutter & Architecture |
+| **Abdullah Alsaggaf** | 445018499 | Backend Logic & Database Design |
+| **Abdulaziz AlTuhami** | 445007829 | System Modeling (UML) & Testing |
+| **Abdulaziz Alaiban** | 447014786 | Scrum Management & Documentation |
