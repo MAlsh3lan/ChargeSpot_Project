@@ -1,17 +1,55 @@
-# chargespot_app
+# ChargeSpot – Electric Vehicle Charging Station Management System
 
-A new Flutter project.
+**Course:** Software Engineering 1 (CS 1350)  
+**Institution:** Imam Mohammad Ibn Saud Islamic University — College of Computer and Information Sciences (CCIS)  
+**Semester:** First Semester, 2027  
+**Group:** Group 4  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Project Overview
+**ChargeSpot** is a centralized EV charging station management platform built with **Flutter**. It enables electric vehicle drivers to locate nearby stations, filter chargers by connector type and availability, reserve time slots without double-booking conflicts, and complete simulated charging sessions with digital receipts. Administrators manage stations, monitor real-time simulated IoT charger statuses, and track usage and revenue reports through an integrated analytics dashboard.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Application Screenshots
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| Login & Demo Access | Driver Station Search & Booking |
+| :---: | :---: |
+| ![Login Screen](screenshots/login.png) | ![Driver Stations](screenshots/driver_stations.png) |
+
+| Charging Session & Receipt | Admin Analytics & IoT Control |
+| :---: | :---: |
+| ![Session & Receipt](screenshots/driver_sessions.png) | ![Admin Dashboard](screenshots/admin_dashboard.png) |
+
+---
+
+## Key Features (Phase 3 First Release)
+
+### EV Driver Module
+- **Authentication & Registration:** Sign in or register a new driver profile with vehicle details.
+- **Station Discovery & Filtering:** Search stations by name or district and filter by plug type (`CCS`, `Type 2`, `CHAdeMO`) or real-time availability.
+- **Conflict-Free Slot Reservation:** Book specific chargers for selected time intervals with atomic conflict validation (`409 Conflict` protection).
+- **Simulated Charging & Digital Receipts:** Simulate kWh energy consumption, process mock payments, and generate instant digital receipts.
+- **Garage Management:** Register and manage multiple electric vehicles per driver account.
+
+### System Admin Module
+- **Analytics & KPI Dashboard:** Live tracking of total revenue (SAR), energy delivered (kWh), completed sessions, and weekly utilization charts.
+- **Station & Charger Management:** Add new charging stations and register additional chargers dynamically.
+- **Simulated IoT Status Control:** Override or update individual charger states (`Available`, `In Use`, `Reserved`, `Out of Service`).
+
+---
+
+## Project Architecture & Structure
+
+```text
+lib/
+ ├── main.dart                          # Application entry point & custom dark theme configuration
+ ├── models/
+ │    └── chargespot_models.dart        # Core domain entities (User, Vehicle, Station, Charger, Reservation)
+ ├── services/
+ │    └── chargespot_service.dart       # Business logic, conflict validation, mock IoT & payment engine
+ └── screens/
+      ├── login_screen.dart             # Authentication, registration & quick demo access
+      ├── driver_home_screen.dart       # Driver search, booking, charging checkout & garage UI
+      └── admin_dashboard_screen.dart   # Admin KPI reports, utilization chart & station controls
